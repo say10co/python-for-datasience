@@ -1,5 +1,5 @@
-#*test*.py
+*test*.py
 __pycache__
-#*.jpg
-#*.jpeg
-#requirements.txt
+*.jpg
+*.jpeg
+requirements.txt
