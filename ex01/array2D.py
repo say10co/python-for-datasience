@@ -1,4 +1,4 @@
-import numpy
+import numpy as np
 
 def slice_me(family: list, start: int, end: int) -> list:
     try:
@@ -8,9 +8,9 @@ def slice_me(family: list, start: int, end: int) -> list:
                 raise AssertionError("start and end must be of type int")
         if not all(len(item) == len(family[0]) for item in family):
             raise AssertionError("Input list with different sizes.")
-        print(f"My shape is : {numpy.array(family).shape}")
-        print(f"My new shape is : {numpy.array(family)[start:end+1].shape}")
-        return numpy.array(family)[start:end].tolist()
+        print(f"My shape is : {np.array(family).shape}")
+        print(f"My new shape is : {np.array(family)[start:end+1].shape}")
+        return np.array(family)[start:end].tolist()
     except AssertionError as error:
         print(f"error: {error}")
         return ""
